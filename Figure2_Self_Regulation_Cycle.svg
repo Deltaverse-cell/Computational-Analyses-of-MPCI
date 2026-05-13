@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs>
+
+  <!-- Curved arrow markers -->
+  <marker id="ca" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <polygon points="0 0, 10 4, 0 8" fill="#2E4057"/>
+  </marker>
+  <marker id="ca2" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <polygon points="0 0, 10 4, 0 8" fill="#4A8CC7"/>
+  </marker>
+
+  <!-- Node gradients -->
+  <radialGradient id="gBreath" cx="50%" cy="40%" r="60%">
+    <stop offset="0%" style="stop-color:#4A8CC7"/>
+    <stop offset="100%" style="stop-color:#1A2D4A"/>
+  </radialGradient>
+  <radialGradient id="gANS" cx="50%" cy="40%" r="60%">
+    <stop offset="0%" style="stop-color:#52BE80"/>
+    <stop offset="100%" style="stop-color:#0B5345"/>
+  </radialGradient>
+  <radialGradient id="gNeural" cx="50%" cy="40%" r="60%">
+    <stop offset="0%" style="stop-color:#7986CB"/>
+    <stop offset="100%" style="stop-color:#1A237E"/>
+  </radialGradient>
+  <radialGradient id="gEmot" cx="50%" cy="40%" r="60%">
+    <stop offset="0%" style="stop-color:#E74C3C"/>
+    <stop offset="100%" style="stop-color:#7B241C"/>
+  </radialGradient>
+  <radialGradient id="gAware" cx="50%" cy="40%" r="60%">
+    <stop offset="0%" style="stop-color:#F0B429"/>
+    <stop offset="100%" style="stop-color:#7D5A00"/>
+  </radialGradient>
+  <radialGradient id="gCenter" cx="40%" cy="35%" r="65%">
+    <stop offset="0%" style="stop-color:#243B55"/>
+    <stop offset="100%" style="stop-color:#0D1B2A"/>
+  </radialGradient>
+
+  <filter id="sh">
+    <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#00000025"/>
+  </filter>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="4" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<!-- Background -->
+<rect width="860" height="500" fill="#F0F3F7" rx="10"/>
+
+<!-- Faint orbital guide rings -->
+<circle cx="430" cy="248" r="185" fill="none" stroke="#C8D6E5" stroke-width="1"   stroke-dasharray="4,4"/>
+<circle cx="430" cy="248" r="150" fill="none" stroke="#C8D6E5" stroke-width="0.7" stroke-dasharray="3,5"/>
+
+<!-- ══════════════════════════════════════════════
+     CENTRE NODE — KRIYA YOGA / BREATH
+══════════════════════════════════════════════ -->
+<circle cx="430" cy="248" r="76" fill="url(#gCenter)" filter="url(#sh)"/>
+<circle cx="430" cy="248" r="76" fill="none" stroke="#4A8CC7" stroke-width="2"/>
+<circle cx="430" cy="248" r="58" fill="none" stroke="#4A8CC7" stroke-width="0.8" opacity="0.4"/>
+
+<!-- Lotus petals (subtle) -->
+<g opacity="0.22" fill="#4A8CC7">
+  <ellipse cx="430" cy="185" rx="8" ry="18" transform="rotate(0,430,248)"/>
+  <ellipse cx="430" cy="185" rx="8" ry="18" transform="rotate(45,430,248)"/>
+  <ellipse cx="430" cy="185" rx="8" ry="18" transform="rotate(90,430,248)"/>
+  <ellipse cx="430" cy="185" rx="8" ry="18" transform="rotate(135,430,248)"/>
+  <ellipse cx="430" cy="185" rx="8" ry="18" transform="rotate(180,430,248)"/>
+  <ellipse cx="430" cy="185" rx="8" ry="18" transform="rotate(225,430,248)"/>
+  <ellipse cx="430" cy="185" rx="8" ry="18" transform="rotate(270,430,248)"/>
+  <ellipse cx="430" cy="185" rx="8" ry="18" transform="rotate(315,430,248)"/>
+</g>
+
+<text x="430" y="240" text-anchor="middle" font-size="22" fill="white" font-weight="700">ॐ</text>
+<text x="430" y="261" text-anchor="middle" font-size="11.5" font-weight="900" fill="#AED6F1" letter-spacing="1.5">KRIYA YOGA</text>
+<text x="430" y="278" text-anchor="middle" font-size="9.5" fill="#7FB3D3" font-style="italic">Self-Regulation Cycle</text>
+
+<!-- ══════════════════════════════════════════════
+     NODE POSITIONS (5 nodes on circle r=185)
+     Angles from top, clockwise:
+     Node 1 — BREATH       top       (430, 63)
+     Node 2 — AUTONOMIC    top-right (606, 152)
+     Node 3 — EMOTIONAL    bot-right (539, 388)
+     Node 4 — NEURAL       bot-left  (321, 388)
+     Node 5 — AWARENESS    top-left  (254, 152)
+══════════════════════════════════════════════ -->
+
+<!-- ── NODE 1: BREATH (top) ── cx=430 cy=63 r=56 -->
+<circle cx="430" cy="63"  r="56" fill="url(#gBreath)" filter="url(#sh)"/>
+<circle cx="430" cy="63"  r="56" fill="none" stroke="#5DADE2" stroke-width="1.8"/>
+<!-- Breath wave inside -->
+<path d="M 388,65 C 400,50 412,50 424,65 C 436,80 448,80 460,65 C 472,50 480,50 472,65"
+  stroke="white" stroke-width="2" fill="none" opacity="0.7" stroke-linecap="round"/>
+<text x="430" y="48" text-anchor="middle" font-size="13" font-weight="900" fill="white">BREATH</text>
+<text x="430" y="67" text-anchor="middle" font-size="10" fill="#AED6F1">Prāṇāyāma</text>
+<text x="430" y="83" text-anchor="middle" font-size="9.5" fill="#7FB3D3">Slow · Regulated</text>
+<text x="430" y="100" text-anchor="middle" font-size="8.5" fill="#5DADE2" font-style="italic">≤6 cycles/min</text>
+
+<!-- ── NODE 2: AUTONOMIC (top-right) ── cx=606 cy=152 r=56 -->
+<circle cx="606" cy="152" r="56" fill="url(#gANS)" filter="url(#sh)"/>
+<circle cx="606" cy="152" r="56" fill="none" stroke="#52BE80" stroke-width="1.8"/>
+<!-- Heartbeat line inside -->
+<polyline points="560,154 572,154 578,138 584,170 590,148 596,158 602,154 618,154"
+  stroke="white" stroke-width="2" fill="none" opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="606" y="128" text-anchor="middle" font-size="11.5" font-weight="900" fill="white">AUTONOMIC</text>
+<text x="606" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#A9DFBF">↑ HRV</text>
+<text x="606" y="163" text-anchor="middle" font-size="9.5" fill="#A9DFBF">Vagal Tone</text>
+<text x="606" y="180" text-anchor="middle" font-size="8.5" fill="#76D7C4" font-style="italic">Parasympathetic</text>
+
+<!-- ── NODE 3: EMOTIONAL (bottom-right) ── cx=539 cy=388 r=56 -->
+<circle cx="539" cy="388" r="56" fill="url(#gEmot)" filter="url(#sh)"/>
+<circle cx="539" cy="388" r="56" fill="none" stroke="#E74C3C" stroke-width="1.8"/>
+<!-- Two curved lines representing calming waves -->
+<path d="M 497,388 C 511,372 527,372 539,388 C 551,404 567,404 581,388" stroke="white" stroke-width="2" fill="none" opacity="0.65" stroke-linecap="round"/>
+<text x="539" y="364" text-anchor="middle" font-size="11.5" font-weight="900" fill="white">EMOTIONAL</text>
+<text x="539" y="382" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FADBD8">↓ Anxiety</text>
+<text x="539" y="399" text-anchor="middle" font-size="9.5" fill="#FADBD8">↑ Resilience</text>
+<text x="539" y="416" text-anchor="middle" font-size="8.5" fill="#F1948A" font-style="italic">↑ GABA</text>
+
+<!-- ── NODE 4: NEURAL (bottom-left) ── cx=321 cy=388 r=56 -->
+<circle cx="321" cy="388" r="56" fill="url(#gNeural)" filter="url(#sh)"/>
+<circle cx="321" cy="388" r="56" fill="none" stroke="#7986CB" stroke-width="1.8"/>
+<!-- Three nested arcs (oscillation bands) -->
+<path d="M 279,394 C 291,378 307,378 321,394 C 335,410 351,410 363,394" stroke="white" stroke-width="1.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+<path d="M 287,382 C 299,368 315,368 321,382 C 327,396 345,396 357,382" stroke="white" stroke-width="2" fill="none" opacity="0.7" stroke-linecap="round"/>
+<text x="321" y="364" text-anchor="middle" font-size="11.5" font-weight="900" fill="white">NEURAL</text>
+<text x="321" y="382" text-anchor="middle" font-size="10" font-weight="700" fill="#C5CAE9">Theta · Alpha</text>
+<text x="321" y="399" text-anchor="middle" font-size="9.5" fill="#C5CAE9">↑ Coherence</text>
+<text x="321" y="416" text-anchor="middle" font-size="8.5" fill="#9FA8DA" font-style="italic">Cognition · Focus</text>
+
+<!-- ── NODE 5: AWARENESS (top-left) ── cx=254 cy=152 r=56 -->
+<circle cx="254" cy="152" r="56" fill="url(#gAware)" filter="url(#sh)"/>
+<circle cx="254" cy="152" r="56" fill="none" stroke="#F0B429" stroke-width="1.8"/>
+<!-- Eye-like shape (inward attention) -->
+<path d="M 214,152 C 234,136 274,136 294,152 C 274,168 234,168 214,152Z" fill="none" stroke="white" stroke-width="1.8" opacity="0.6"/>
+<circle cx="254" cy="152" r="8" fill="white" opacity="0.6"/>
+<text x="254" y="127" text-anchor="middle" font-size="11.5" font-weight="900" fill="white">AWARENESS</text>
+<text x="254" y="145" text-anchor="middle" font-size="10" font-weight="700" fill="#FFF9DC">Inner Stillness</text>
+<text x="254" y="162" text-anchor="middle" font-size="9.5" fill="#FFF9DC">↑ Attention</text>
+<text x="254" y="179" text-anchor="middle" font-size="8.5" fill="#FFF3A0" font-style="italic">Pratyāhāra</text>
+
+<!-- ══════════════════════════════════════════════
+     CURVED ARROWS CONNECTING THE CYCLE (clockwise)
+     1-BREATH → 2-AUTONOMIC → 3-EMOTIONAL
+     → 4-NEURAL → 5-AWARENESS → back to 1-BREATH
+══════════════════════════════════════════════ -->
+
+<!-- Arrow 1→2: Breath → Autonomic -->
+<path d="M 476,88 C 522,90 556,116 562,148"
+  stroke="#2E4057" stroke-width="2.8" fill="none" marker-end="url(#ca)" stroke-linecap="round"/>
+
+<!-- Arrow 2→3: Autonomic → Emotional -->
+<path d="M 618,204 C 626,268 596,332 568,368"
+  stroke="#2E4057" stroke-width="2.8" fill="none" marker-end="url(#ca)" stroke-linecap="round"/>
+
+<!-- Arrow 3→4: Emotional → Neural -->
+<path d="M 483,400 C 462,416 400,416 377,400"
+  stroke="#2E4057" stroke-width="2.8" fill="none" marker-end="url(#ca)" stroke-linecap="round"/>
+
+<!-- Arrow 4→5: Neural → Awareness -->
+<path d="M 292,368 C 262,332 240,274 244,208"
+  stroke="#2E4057" stroke-width="2.8" fill="none" marker-end="url(#ca)" stroke-linecap="round"/>
+
+<!-- Arrow 5→1: Awareness → Breath (completes cycle) -->
+<path d="M 298,116 C 330,82 374,66 374,63"
+  stroke="#4A8CC7" stroke-width="3" fill="none" marker-end="url(#ca2)" stroke-linecap="round" stroke-dasharray="6,3"/>
+
+<!-- ══════════════════════════════════════════════
+     STEP LABELS ON ARROWS (minimal — 1-2 words)
+══════════════════════════════════════════════ -->
+<!-- Step 1→2 -->
+<rect x="510" y="92" width="68" height="22" rx="10" fill="#2E4057" opacity="0.85"/>
+<text x="544" y="107" text-anchor="middle" font-size="9.5" font-weight="700" fill="white">↑ Vagal Drive</text>
+
+<!-- Step 2→3 -->
+<rect x="624" y="265" width="66" height="22" rx="10" fill="#2E4057" opacity="0.85"/>
+<text x="657" y="280" text-anchor="middle" font-size="9.5" font-weight="700" fill="white">↓ Cortisol</text>
+
+<!-- Step 3→4 -->
+<rect x="406" y="412" width="76" height="22" rx="10" fill="#2E4057" opacity="0.85"/>
+<text x="444" y="427" text-anchor="middle" font-size="9.5" font-weight="700" fill="white">↓ Reactivity</text>
+
+<!-- Step 4→5 -->
+<rect x="210" y="265" width="74" height="22" rx="10" fill="#2E4057" opacity="0.85"/>
+<text x="247" y="280" text-anchor="middle" font-size="9.5" font-weight="700" fill="white">↑ Attention</text>
+
+<!-- Step 5→1 (dashed — reinforcing loop closes) -->
+<rect x="316" y="68" width="86" height="22" rx="10" fill="#4A8CC7" opacity="0.9"/>
+<text x="359" y="83" text-anchor="middle" font-size="9.5" font-weight="700" fill="white">Deepens Breath</text>
+
+<!-- ══════════════════════════════════════════════
+     RIGHT SIDE LEGEND — MPCI RESULT BADGE
+══════════════════════════════════════════════ -->
+<rect x="730" y="178" width="116" height="138" rx="12" fill="#1A2D4A" filter="url(#sh)"/>
+<text x="788" y="200" text-anchor="middle" font-size="9" font-weight="700" fill="#7FB3D3" letter-spacing="0.5">DEEP REGULATION</text>
+<line x1="742" y1="206" x2="834" y2="206" stroke="#4A8CC7" stroke-width="0.8"/>
+<text x="788" y="228" text-anchor="middle" font-size="24" font-weight="900" fill="white">0.3771</text>
+<text x="788" y="246" text-anchor="middle" font-size="9.5" fill="#A9DFBF">MPCI Score</text>
+<line x1="742" y1="254" x2="834" y2="254" stroke="#4A8CC7" stroke-width="0.6" opacity="0.5"/>
+<text x="788" y="268" text-anchor="middle" font-size="8.5" fill="#7FB3D3">vs. Irregular</text>
+<text x="788" y="283" text-anchor="middle" font-size="22" font-weight="700" fill="#E74C3C">0.3747</text>
+<text x="788" y="300" text-anchor="middle" font-size="8.5" fill="#F1948A">Lowest coherence</text>
+
+<!-- Left side label -->
+<rect x="14" y="178" width="120" height="100" rx="12" fill="#1A2D4A" filter="url(#sh)"/>
+<text x="74" y="206" text-anchor="middle" font-size="10" font-weight="700" fill="#7FB3D3">SELF-</text>
+<text x="74" y="220" text-anchor="middle" font-size="10" font-weight="700" fill="#7FB3D3">REINFORCING</text>
+<text x="74" y="234" text-anchor="middle" font-size="10" font-weight="700" fill="#7FB3D3">CYCLE</text>
+<line x1="24" y1="240" x2="124" y2="240" stroke="#4A8CC7" stroke-width="0.6" opacity="0.5"/>
+<text x="74" y="256" text-anchor="middle" font-size="8.5" fill="#AED6F1" font-style="italic">Each loop deepens</text>
+<text x="74" y="268" text-anchor="middle" font-size="8.5" fill="#AED6F1" font-style="italic">inner coherence</text>
+
+<!-- ══════════════════════════════════════════════
+     CAPTION
+══════════════════════════════════════════════ -->
+<text x="430" y="464" text-anchor="middle" font-size="9.5" fill="#555">
+  <tspan font-weight="700">Figure 3.</tspan>
+  <tspan font-style="italic"> The self-reinforcing psychophysiological regulation cycle of Kriya Yoga. Regulated breathing initiates a cascade across autonomic, emotional, neural, and</tspan>
+</text>
+<text x="430" y="479" text-anchor="middle" font-size="9.5" fill="#555" font-style="italic">
+  attentional systems — each step deepening the next, with awareness returning to deepen the breath and complete the cycle.
+</text>
+</svg>

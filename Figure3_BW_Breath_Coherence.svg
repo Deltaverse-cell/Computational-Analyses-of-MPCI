@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320"
+     font-family="Arial, Helvetica, sans-serif">
+
+<!-- Background -->
+<rect width="680" height="320" fill="#FFFFFF" rx="6"/>
+<rect width="680" height="320" fill="none" stroke="#333" stroke-width="1.5" rx="6"/>
+
+<!-- ══════════════════════════════════════
+     TITLE
+══════════════════════════════════════ -->
+<text x="340" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#111" letter-spacing="0.3">
+  Respiratory Regulation and Emergent Psychophysiological Coherence
+</text>
+<line x1="20" y1="34" x2="660" y2="34" stroke="#333" stroke-width="0.8"/>
+
+<!-- ══════════════════════════════════════
+     LEFT AXIS LABEL
+══════════════════════════════════════ -->
+<text transform="rotate(-90,18,188)" x="18" y="188" text-anchor="middle"
+      font-size="9.5" fill="#444" font-style="italic">Breathing Pattern</text>
+
+<!-- ══════════════════════════════════════
+     ROW DIVIDERS
+══════════════════════════════════════ -->
+<line x1="28" y1="34"  x2="660" y2="34"  stroke="#DDD" stroke-width="0.5"/>
+<line x1="28" y1="116" x2="660" y2="116" stroke="#BBB" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="28" y1="198" x2="660" y2="198" stroke="#BBB" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="28" y1="280" x2="660" y2="280" stroke="#DDD" stroke-width="0.5"/>
+
+<!-- ══════════════════════════════════════
+     ROW LABELS (left column)
+══════════════════════════════════════ -->
+<!-- Row 1 label -->
+<rect x="28" y="44" width="118" height="62" rx="4" fill="#F0F0F0" stroke="#999" stroke-width="0.8"/>
+<text x="87" y="64"  text-anchor="middle" font-size="10.5" font-weight="700" fill="#111">IRREGULAR</text>
+<text x="87" y="79"  text-anchor="middle" font-size="9"   fill="#444">Dysregulated</text>
+<text x="87" y="93"  text-anchor="middle" font-size="9"   fill="#444">Breathing</text>
+<text x="87" y="106" text-anchor="middle" font-size="8"   fill="#666" font-style="italic">Chaotic variability</text>
+
+<!-- Row 2 label -->
+<rect x="28" y="126" width="118" height="62" rx="4" fill="#E8E8E8" stroke="#777" stroke-width="0.8"/>
+<text x="87" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111">MODERATE</text>
+<text x="87" y="161" text-anchor="middle" font-size="9"   fill="#444">Partial</text>
+<text x="87" y="175" text-anchor="middle" font-size="9"   fill="#444">Regulation</text>
+<text x="87" y="188" text-anchor="middle" font-size="8"   fill="#666" font-style="italic">Semi-rhythmic</text>
+
+<!-- Row 3 label -->
+<rect x="28" y="208" width="118" height="62" rx="4" fill="#222" stroke="#111" stroke-width="0.8"/>
+<text x="87" y="228" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFF">DEEP</text>
+<text x="87" y="243" text-anchor="middle" font-size="9"   fill="#CCC">Regulated</text>
+<text x="87" y="257" text-anchor="middle" font-size="9"   fill="#CCC">Breathing</text>
+<text x="87" y="270" text-anchor="middle" font-size="8"   fill="#AAA" font-style="italic">Prāṇāyāma</text>
+
+<!-- ══════════════════════════════════════
+     WAVEFORM PANEL BACKGROUND
+══════════════════════════════════════ -->
+<rect x="154" y="38"  width="436" height="74" rx="3" fill="#FAFAFA" stroke="#CCC" stroke-width="0.8"/>
+<rect x="154" y="120" width="436" height="74" rx="3" fill="#F5F5F5" stroke="#CCC" stroke-width="0.8"/>
+<rect x="154" y="204" width="436" height="74" rx="3" fill="#F0F0F0" stroke="#CCC" stroke-width="0.8"/>
+
+<!-- Baseline guides (faint) -->
+<line x1="154" y1="75"  x2="590" y2="75"  stroke="#E0E0E0" stroke-width="0.6"/>
+<line x1="154" y1="157" x2="590" y2="157" stroke="#E0E0E0" stroke-width="0.6"/>
+<line x1="154" y1="241" x2="590" y2="241" stroke="#E0E0E0" stroke-width="0.6"/>
+
+<!-- ══════════════════════════════════════
+     ROW 1 — IRREGULAR / CHAOTIC WAVEFORM
+══════════════════════════════════════ -->
+<polyline
+  points="
+    158,75 166,54 171,88 177,48 183,82 188,58 193,91 199,62 204,84
+    209,50 214,79 220,92 225,55 231,78 236,47 242,85 247,60 253,88
+    258,52 264,80 269,44 275,76 280,90 285,57 291,82 296,50 302,86
+    307,63 313,78 318,46 324,85 329,58 335,90 340,54 346,80 351,47
+    357,83 362,62 368,88 373,50 379,75 384,92 390,56 396,80 401,49
+    407,84 412,61 418,90 423,53 429,79 434,46 440,86 445,60 451,84
+    457,50 463,78 468,44 474,82 479,56 485,90 490,55 496,78 502,48
+    507,84 513,60 519,86 524,52 530,75 535,90 541,57 547,79 552,46
+    558,85 563,63 569,88 574,51 580,78 585,93 590,60"
+  stroke="#111" stroke-width="1.8" fill="none"
+  stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- ══════════════════════════════════════
+     ROW 2 — MODERATE / SEMI-REGULAR WAVEFORM
+══════════════════════════════════════ -->
+<path d="
+  M 158,157
+  C 170,135 182,135 194,157 C 206,179 218,182 230,160
+  C 242,138 254,136 266,157 C 278,178 290,180 302,159
+  C 314,138 324,136 336,156 C 348,176 358,179 370,160
+  C 382,141 392,138 404,157 C 416,176 428,179 440,161
+  C 452,143 462,140 474,157 C 486,174 498,177 510,160
+  C 522,143 532,140 544,157 C 556,174 568,177 580,161 L 590,157"
+  stroke="#444" stroke-width="2" fill="none"
+  stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Slight noise overlay on moderate -->
+<polyline
+  points="
+    158,157 167,152 176,160 185,153 194,159 203,154
+    212,159 221,153 230,160 239,154 248,158 257,153
+    266,157 275,152 284,160 293,153 302,158 311,154
+    320,158 329,152 338,157 347,152 356,159 365,153
+    374,157 383,153 392,158 401,154 410,158 419,152
+    428,157 437,153 446,159 455,154 464,158 473,153
+    482,157 491,153 500,158 509,154 518,157 527,152
+    536,157 545,153 554,159 563,153 572,157 581,152 590,157"
+  stroke="#888" stroke-width="0.8" fill="none"
+  stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+
+<!-- ══════════════════════════════════════
+     ROW 3 — DEEP / SMOOTH SINE WAVEFORM
+══════════════════════════════════════ -->
+<path d="
+  M 158,241
+  C 176,210 200,210 218,241 C 236,272 260,272 278,241
+  C 296,210 320,210 338,241 C 356,272 380,272 398,241
+  C 416,210 440,210 458,241 C 476,272 500,272 518,241
+  C 536,210 560,210 578,241 L 590,241"
+  stroke="#111" stroke-width="2.8" fill="none"
+  stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- ══════════════════════════════════════
+     RIGHT COLUMN — MPCI VALUE BADGES
+══════════════════════════════════════ -->
+<!-- Row 1 badge -->
+<rect x="596" y="52" width="76" height="48" rx="6" fill="#F0F0F0" stroke="#888" stroke-width="1.2"/>
+<text x="634" y="69"  text-anchor="middle" font-size="8.5" fill="#555">MPCI</text>
+<text x="634" y="86"  text-anchor="middle" font-size="17"  font-weight="900" fill="#333">0.3747</text>
+<text x="634" y="97"  text-anchor="middle" font-size="7.5" fill="#777" font-style="italic">weakest</text>
+
+<!-- Row 2 badge -->
+<rect x="596" y="134" width="76" height="48" rx="6" fill="#D8D8D8" stroke="#666" stroke-width="1.2"/>
+<text x="634" y="151" text-anchor="middle" font-size="8.5" fill="#444">MPCI</text>
+<text x="634" y="168" text-anchor="middle" font-size="17"  font-weight="900" fill="#222">0.3760</text>
+<text x="634" y="179" text-anchor="middle" font-size="7.5" fill="#555" font-style="italic">partial</text>
+
+<!-- Row 3 badge -->
+<rect x="596" y="216" width="76" height="48" rx="6" fill="#111" stroke="#000" stroke-width="1.2"/>
+<text x="634" y="233" text-anchor="middle" font-size="8.5" fill="#AAA">MPCI</text>
+<text x="634" y="250" text-anchor="middle" font-size="17"  font-weight="900" fill="#FFF">0.3771</text>
+<text x="634" y="261" text-anchor="middle" font-size="7.5" fill="#CCC" font-style="italic">highest ▲</text>
+
+<!-- ══════════════════════════════════════
+     BOTTOM AXIS LABELS
+══════════════════════════════════════ -->
+<text x="372" y="294" text-anchor="middle" font-size="9" fill="#555" font-style="italic">
+  Time →  (18,000 simulation steps · perturbation bursts every 3,000 steps)
+</text>
+
+<!-- Vertical bracket on right showing direction of improvement -->
+<line x1="676" y1="52"  x2="676" y2="264" stroke="#333" stroke-width="1.2"/>
+<line x1="670" y1="52"  x2="676" y2="52"  stroke="#333" stroke-width="1.2"/>
+<line x1="670" y1="264" x2="676" y2="264" stroke="#333" stroke-width="1.2"/>
+<polygon points="672,130 676,120 680,130" fill="#333"/>
+<text transform="rotate(90,676,158)" x="676" y="158" text-anchor="middle"
+      font-size="8.5" fill="#333" font-weight="700">Increasing Regulation</text>
+
+<!-- ══════════════════════════════════════
+     CAPTION
+══════════════════════════════════════ -->
+<text x="340" y="308" text-anchor="middle" font-size="9" fill="#333">
+  <tspan font-weight="700">Fig. 4 |</tspan>
+  <tspan font-style="italic"> Breath waveform regularity and emergent MPCI coherence across three respiratory conditions.</tspan>
+</text>
+<text x="340" y="320" text-anchor="middle" font-size="8.8" fill="#555" font-style="italic">
+  Irregular breathing produces low coherence (MPCI = 0.3747); deep Prāṇāyāma regulation yields the highest adaptive coordination (MPCI = 0.3771).
+</text>
+
+</svg>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Arial, Helvetica, sans-serif">
+<defs>
+  <marker id="arr" markerWidth="12" markerHeight="9" refX="11" refY="4.5" orient="auto">
+    <polygon points="0 0, 12 4.5, 0 9" fill="#2E4057"/>
+  </marker>
+  <filter id="sh">
+    <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#00000022"/>
+  </filter>
+</defs>
+
+<!-- ── BACKGROUND ── -->
+<rect width="900" height="440" fill="#F4F6F8" rx="10"/>
+
+<!-- ══════════════════════════════════════
+     LEFT PANEL — STRESSED STATE
+══════════════════════════════════════ -->
+<rect x="16" y="16" width="240" height="390" rx="14" fill="#C0392B" filter="url(#sh)"/>
+
+<!-- Chaotic scattered dots — visual metaphor for disorder -->
+<circle cx="60"  cy="80"  r="5"  fill="#FFFFFF" opacity="0.15"/>
+<circle cx="120" cy="55"  r="9"  fill="#FFFFFF" opacity="0.12"/>
+<circle cx="200" cy="90"  r="4"  fill="#FFFFFF" opacity="0.18"/>
+<circle cx="80"  cy="120" r="12" fill="#FFFFFF" opacity="0.08"/>
+<circle cx="180" cy="70"  r="6"  fill="#FFFFFF" opacity="0.14"/>
+<circle cx="230" cy="110" r="3"  fill="#FFFFFF" opacity="0.2"/>
+<circle cx="50"  cy="140" r="7"  fill="#FFFFFF" opacity="0.1"/>
+
+<!-- Jagged / chaotic waveform -->
+<polyline points="26,175 50,148 68,195 88,140 110,185 132,138 154,178 176,144 198,182 220,145 246,170"
+  stroke="white" stroke-width="3" fill="none" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Label -->
+<text x="136" y="230" text-anchor="middle" font-size="36" font-weight="900" fill="white" opacity="0.95">STRESS</text>
+<text x="136" y="260" text-anchor="middle" font-size="14" fill="#FADBD8" opacity="0.9">Dysregulated State</text>
+
+<!-- 4 keyword tags -->
+<rect x="34" y="280" width="180" height="30" rx="15" fill="white" opacity="0.15"/>
+<text x="124" y="300" text-anchor="middle" font-size="14" font-weight="700" fill="white">Chronic Stress</text>
+
+<rect x="34" y="318" width="180" height="30" rx="15" fill="white" opacity="0.15"/>
+<text x="124" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="white">Poor Sleep</text>
+
+<rect x="34" y="356" width="180" height="30" rx="15" fill="white" opacity="0.15"/>
+<text x="124" y="376" text-anchor="middle" font-size="14" font-weight="700" fill="white">Low HRV</text>
+
+<!-- ══════════════════════════════════════
+     LARGE ARROW LEFT → CENTER
+══════════════════════════════════════ -->
+<line x1="260" y1="211" x2="306" y2="211" stroke="#2E4057" stroke-width="3.5" marker-end="url(#arr)"/>
+
+<!-- ══════════════════════════════════════
+     CENTRE PANEL — KRIYA YOGA
+══════════════════════════════════════ -->
+<rect x="312" y="16" width="276" height="390" rx="14" fill="#1A2D4A" filter="url(#sh)"/>
+
+<!-- Outer ring glow -->
+<circle cx="450" cy="150" r="88" fill="none" stroke="#4A8CC7" stroke-width="1.2" opacity="0.4"/>
+<circle cx="450" cy="150" r="70" fill="none" stroke="#5DADE2" stroke-width="1"   opacity="0.3"/>
+
+<!-- Lotus petals (8 petals, alternating) -->
+<g opacity="0.35" fill="#5DADE2">
+  <ellipse cx="450" cy="88"  rx="9" ry="20" transform="rotate(0,450,150)"/>
+  <ellipse cx="450" cy="88"  rx="9" ry="20" transform="rotate(45,450,150)"/>
+  <ellipse cx="450" cy="88"  rx="9" ry="20" transform="rotate(90,450,150)"/>
+  <ellipse cx="450" cy="88"  rx="9" ry="20" transform="rotate(135,450,150)"/>
+  <ellipse cx="450" cy="88"  rx="9" ry="20" transform="rotate(180,450,150)"/>
+  <ellipse cx="450" cy="88"  rx="9" ry="20" transform="rotate(225,450,150)"/>
+  <ellipse cx="450" cy="88"  rx="9" ry="20" transform="rotate(270,450,150)"/>
+  <ellipse cx="450" cy="88"  rx="9" ry="20" transform="rotate(315,450,150)"/>
+</g>
+
+<!-- Inner glow circle -->
+<circle cx="450" cy="150" r="44" fill="#4A8CC7" opacity="0.2"/>
+<circle cx="450" cy="150" r="28" fill="#4A8CC7" opacity="0.35"/>
+
+<!-- OM symbol -->
+<text x="450" y="160" text-anchor="middle" font-size="30" fill="white" opacity="0.9" font-weight="700">ॐ</text>
+
+<!-- Title -->
+<text x="450" y="262" text-anchor="middle" font-size="28" font-weight="900" fill="white" letter-spacing="1">KRIYA YOGA</text>
+
+<!-- Breath wave below title -->
+<path d="M 330,294 C 352,274 370,314 392,294 C 414,274 432,314 454,294 C 476,274 494,314 516,294 C 538,274 556,314 570,294"
+  stroke="#4A8CC7" stroke-width="2.5" fill="none" opacity="0.8" stroke-linecap="round"/>
+<text x="450" y="322" text-anchor="middle" font-size="15" fill="#7FB3D3" letter-spacing="2">PRĀṆĀYĀMA</text>
+
+<!-- Three pillars — minimal -->
+<rect x="326" y="342" width="72" height="50" rx="8" fill="#4A8CC7" opacity="0.25"/>
+<text x="362" y="362" text-anchor="middle" font-size="11" font-weight="700" fill="#AED6F1">Tapah</text>
+<text x="362" y="378" text-anchor="middle" font-size="9.5" fill="#7FB3D3">Discipline</text>
+
+<rect x="410" y="342" width="80" height="50" rx="8" fill="#4A8CC7" opacity="0.25"/>
+<text x="450" y="362" text-anchor="middle" font-size="10" font-weight="700" fill="#AED6F1">Svādhyāya</text>
+<text x="450" y="378" text-anchor="middle" font-size="9.5" fill="#7FB3D3">Awareness</text>
+
+<rect x="502" y="342" width="72" height="50" rx="8" fill="#4A8CC7" opacity="0.25"/>
+<text x="538" y="358" text-anchor="middle" font-size="9.5" font-weight="700" fill="#AED6F1">Īśvara-</text>
+<text x="538" y="371" text-anchor="middle" font-size="9.5" font-weight="700" fill="#AED6F1">praṇidhāna</text>
+<text x="538" y="384" text-anchor="middle" font-size="9.5" fill="#7FB3D3">Surrender</text>
+
+<!-- ══════════════════════════════════════
+     LARGE ARROW CENTER → RIGHT
+══════════════════════════════════════ -->
+<line x1="592" y1="211" x2="638" y2="211" stroke="#2E4057" stroke-width="3.5" marker-end="url(#arr)"/>
+
+<!-- ══════════════════════════════════════
+     RIGHT PANEL — COHERENT STATE
+══════════════════════════════════════ -->
+<rect x="644" y="16" width="240" height="390" rx="14" fill="#1E8449" filter="url(#sh)"/>
+
+<!-- Concentric rings — visual metaphor for order/coherence -->
+<circle cx="764" cy="148" r="85" fill="none" stroke="white" stroke-width="1"   opacity="0.12"/>
+<circle cx="764" cy="148" r="65" fill="none" stroke="white" stroke-width="1.5" opacity="0.18"/>
+<circle cx="764" cy="148" r="45" fill="none" stroke="white" stroke-width="2"   opacity="0.25"/>
+<circle cx="764" cy="148" r="25" fill="none" stroke="white" stroke-width="2.5" opacity="0.35"/>
+<circle cx="764" cy="148" r="10" fill="white"              opacity="0.5"/>
+
+<!-- Smooth sine wave -->
+<path d="M 652,175 C 674,148 692,148 714,175 C 736,202 754,202 776,175 C 798,148 816,148 838,175 C 852,193 864,198 876,196"
+  stroke="white" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round"/>
+
+<!-- Label -->
+<text x="764" y="240" text-anchor="middle" font-size="28" font-weight="900" fill="white" opacity="0.95">BALANCE</text>
+<text x="764" y="264" text-anchor="middle" font-size="14" fill="#A9DFBF" opacity="0.9">Psychophysiological Coherence</text>
+
+<!-- 4 keyword tags -->
+<rect x="662" y="284" width="180" height="30" rx="15" fill="white" opacity="0.15"/>
+<text x="752" y="304" text-anchor="middle" font-size="14" font-weight="700" fill="white">↑ Heart Rate Variability</text>
+
+<rect x="662" y="322" width="180" height="30" rx="15" fill="white" opacity="0.15"/>
+<text x="752" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="white">↑ Emotional Stability</text>
+
+<rect x="662" y="360" width="180" height="30" rx="15" fill="white" opacity="0.15"/>
+<text x="752" y="380" text-anchor="middle" font-size="14" font-weight="700" fill="white">↑ Mental Clarity</text>
+
+<!-- ══════════════════════════════════════
+     FIGURE CAPTION
+══════════════════════════════════════ -->
+<text x="450" y="424" text-anchor="middle" font-size="9.5" fill="#555">
+  <tspan font-weight="700">Figure 1.</tspan>
+  <tspan font-style="italic"> Kriya Yoga regulated breathing (Prāṇāyāma) bridges modern psychophysiological dysregulation (left) and emergent inner coherence (right). Yoga Sutras, Maharshi Patanjali.</tspan>
+</text>
+</svg>
