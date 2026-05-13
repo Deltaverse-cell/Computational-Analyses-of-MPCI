@@ -2,8 +2,6 @@
 Reproducible computational framework and simulation environment for the Multi-Modal Phase Coherence Index (MPCI) investigating psychophysiological coherence during regulated controlled breathing.
 # Multi-Modal Phase Coherence Index (MPCI)
 
-Copyright (c) 2026 Pranshu Bharadwaj
-
 ## A Computational Framework for Investigating Psychophysiological Coherence During Regulated Breathing
 
 The framework explores adaptive coordination among respiratory, neural, autonomic, attentional, emotional, and endocrine-related oscillatory systems under biologically realistic nonlinear and noisy conditions.
@@ -32,5 +30,7 @@ The framework integrates:
 - metastable synchronization dynamics,
 - perturbation recovery analysis,
 - Monte Carlo robustness simulations.
+
+Copyright (c) 2026 Pranshu Bharadwaj
 
 ---
